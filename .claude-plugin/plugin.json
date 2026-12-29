@@ -1,0 +1,10 @@
+{
+  "name": "agimo",
+  "displayName": "Agimo: Belgium Real Estate",
+  "version": "1.0.0",
+  "description": "Belgium real estate: search houses and apartments for sale or rent in Flanders, Brussels and Wallonia. Vastgoed in België: huizen en appartementen te koop of te huur, van immokantoren. Immobilier en Belgique : maisons et appartements à vendre ou à louer.",
+  "author": { "name": "Agimo", "url": "https://agimo.be" },
+  "homepage": "https://agimo.be/assistants",
+  "license": "MIT",
+  "keywords": ["belgium", "real estate", "property", "houses", "apartments", "rent", "vastgoed", "immo", "huis te koop", "appartement te huur", "immobilier", "maison à vendre"]
+}
